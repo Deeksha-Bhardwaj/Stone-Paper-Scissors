@@ -1,0 +1,39 @@
+body{
+    font-family: arial;
+    background-color: black;
+    color: white;
+}
+
+#gametext {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.css-result{
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 50px;
+}
+.resetbutton{
+    padding: 9px 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.gameimg{
+   
+    height: 50px;
+}
+.gamebutton{
+    background-color:transparent;
+    border: 3px solid white;
+    border-radius : 60px ;
+     width: 120px;
+  height: 120px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.css-score{
+    margin-top: 60px;
+}
